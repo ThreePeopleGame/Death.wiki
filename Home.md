@@ -1,1 +1,3 @@
-Welcome to the Death wiki!
+## 开发人员
+## 设计说明
+## 故事介绍
